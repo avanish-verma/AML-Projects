@@ -1,0 +1,4 @@
+transaction_id,amount,source,destination,date
+1,9500,Acct123,Acct789,2025-01-02
+2,9700,Acct123,Acct456,2025-01-03
+3,50000,Acct555,Acct777,2025-01-05

@@ -1,0 +1,3 @@
+# Transaction Monitoring Case Analysis
+
+- Identified structuring patterns...
